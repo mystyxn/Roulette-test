@@ -1,5 +1,6 @@
 
 import React, { useState, useCallback, useRef } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import SlotMachine from './components/SlotMachine';
 import ResultModal from './components/ResultModal';
 import TicketStore from './components/TicketStore';
@@ -210,6 +211,7 @@ const App: React.FC = () => {
           onClose={() => setShowAdmin(false)}
         />
       )}
+      <SpeedInsights />
     </div>
   );
 };
