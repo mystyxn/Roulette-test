@@ -1,0 +1,5 @@
+{
+  "name": "Lucky Roulette Event",
+  "description": "An interactive 8-segment roulette event application where users can spin for prizes including a 'Next Time' option, featuring ticket management and a premium visual experience.",
+  "requestFramePermissions": []
+}
